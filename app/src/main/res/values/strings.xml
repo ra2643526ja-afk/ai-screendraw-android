@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AI ScreenDraw</string>
+    <string name="accessibility_description">Allows ScreenDraw to display drawing overlay on top of other apps.</string>
+</resources>
